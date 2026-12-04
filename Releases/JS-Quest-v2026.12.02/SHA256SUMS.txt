@@ -1,1 +1,1 @@
-1563c2f47175e18c75ff5712f9cacb0fb2271385ca0659bcd48a569fa9aa1e80  /mnt/data/JS-Quest-App-Release-v2026.12.02/JS-Quest-v2026.12.02.apk
+1563c2f47175e18c75ff5712f9cacb0fb2271385ca0659bcd48a569fa9aa1e80  JS-Quest-v2026.12.02.apk
