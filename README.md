@@ -53,7 +53,7 @@ Only install APK files published through this repository's official Releases pag
 
 ## Verify the APK
 
-Each release provides a `SHA256SUMS.txt` checksum file.
+Use the checksum file stored in this repository: [SHA256SUMS.txt](https://github.com/ihasan2008/JS-Quest-App/blob/main/Releases/JS-Quest-v2026.12.02/SHA256SUMS.txt). Keep the APK and this checksum file in the same folder.
 
 **Windows PowerShell**
 
@@ -61,14 +61,18 @@ Each release provides a `SHA256SUMS.txt` checksum file.
 Get-FileHash .\JS-Quest-v2026.12.02.apk -Algorithm SHA256
 ```
 
-Compare the displayed SHA256 value with the value in the release's `SHA256SUMS.txt` file.
+Compare the displayed SHA256 value with the value in `SHA256SUMS.txt`.
 
 **Linux / Termux**
 
-Place the APK and `SHA256SUMS.txt` in the same folder, then run:
-
 ```bash
 sha256sum -c SHA256SUMS.txt
+```
+
+The expected SHA-256 for v2026.12.02 is:
+
+```text
+1563c2f47175e18c75ff5712f9cacb0fb2271385ca0659bcd48a569fa9aa1e80
 ```
 
 ## Important Signing Notice
