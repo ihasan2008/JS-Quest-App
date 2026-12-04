@@ -1,10 +1,29 @@
 # JS Quest — Android App
 
-**JavaScript — Programming with Problem Solving**
+<p align="center">
+  <img src="assets/logo.png" alt="JS Quest logo" width="180">
+</p>
 
-Designed by **HaSaN**
+<h3 align="center">JavaScript — Programming with Problem Solving</h3>
+<p align="center">Designed by <strong>HaSaN</strong></p>
 
-JS Quest is an offline-first JavaScript learning and problem-solving app designed to help learners understand JavaScript, develop logical thinking, and improve problem-solving skills.
+JS Quest is an offline-first JavaScript learning and problem-solving app. It helps learners understand JavaScript, develop logical thinking, and improve problem-solving skills.
+
+## Download
+
+<p align="center">
+  <a href="https://github.com/ihasan2008/JS-Quest-App/releases/latest">
+    <strong>Download the Latest Android APK</strong>
+  </a>
+</p>
+
+1. Open the [latest release](https://github.com/ihasan2008/JS-Quest-App/releases/latest).
+2. Download the `JS-Quest-*.apk` file.
+3. Open the APK on your Android device.
+4. If prompted, allow your browser or file manager to install unknown apps.
+5. Continue the installation.
+
+Only install APK files published through this repository's official Releases page.
 
 ## Features
 
@@ -12,77 +31,88 @@ JS Quest is an offline-first JavaScript learning and problem-solving app designe
 - English and Bangla content
 - Local-first learning progress storage
 - Offline-friendly learning experience
-- Simple and focused learning environment
+- Focused learning environment
 
-## Download
+## Screenshots
 
-Download the latest Android APK from the official GitHub Releases page:
+| Learning | Dashboard |
+|---|---|
+| ![Learning screen](assets/screenshots/Screenshot_20261201-041245_28045617.jpg) | ![Dashboard screen](assets/screenshots/Screenshot_20261201-042115_b44ffdd4.jpg) |
 
-**[Download Latest Release](https://github.com/ihasan2008/JS-Quest-App/releases/latest)**
-
-Download the APK asset from the latest release.
-
-## Install on Android
-
-1. Open the [Latest Release](https://github.com/ihasan2008/JS-Quest-App/releases/latest).
-2. Download the latest `JS-Quest-*.apk` file.
-3. Open the downloaded APK on your Android device.
-4. If Android asks, allow your browser or file manager to install unknown apps.
-5. Continue the installation.
-
-Only install APK files published through this official repository's Releases page.
+| App screen | App screen |
+|---|---|
+| ![App screen](assets/screenshots/Screenshot_20261201-042222_8b330b5c.jpg) | ![App screen](assets/screenshots/Screenshot_20261201-042306_00420bb7.jpg) |
 
 ## Release Information
 
 | Item | Details |
 |---|---|
-| App Name | JS Quest |
-| Release Version | v2026.12.02 |
-| Android Application ID | `com.hasan.jsquest` |
-| App Title | JavaScript — Programming with Problem Solving |
+| App name | JS Quest |
+| Current release | [v2026.12.02](https://github.com/ihasan2008/JS-Quest-App/releases/tag/v2026.12.02) |
+| Android application ID | `com.hasan.jsquest` |
+| App title | JavaScript — Programming with Problem Solving |
 | Creator | HaSaN |
-| Package Format | Android APK |
+| Package | Android APK |
 
-## APK Verification
+## Verify the APK
 
-The release includes a `SHA256SUMS.txt` file containing the APK's SHA-256 checksum.
+Each release provides a `SHA256SUMS.txt` checksum file.
 
-You can use it to verify that your downloaded APK matches the published release file.
+**Windows PowerShell**
 
-## Important Security Notice
+```powershell
+Get-FileHash .\JS-Quest-v2026.12.02.apk -Algorithm SHA256
+```
 
-The currently uploaded APK is signed with an Android Debug certificate.
+Compare the displayed SHA256 value with the value in the release's `SHA256SUMS.txt` file.
 
-Before publishing a production release:
+**Linux / Termux**
 
-1. Create a private Android Release Keystore.
-2. Configure the app to use release signing.
-3. Keep the keystore and passwords secure.
-4. Publish the new release-signed APK.
-5. Use the same signing key for future app updates.
+Place the APK and `SHA256SUMS.txt` in the same folder, then run:
 
-**Never upload your private keystore, passwords, access tokens, or other secrets to GitHub.**
+```bash
+sha256sum -c SHA256SUMS.txt
+```
+
+## Important Signing Notice
+
+The currently published v2026.12.02 APK is signed with an **Android Debug certificate**. Treat it as a test build, not a production-signed stable release.
+
+Before publishing a production APK:
+
+1. Create a private Android release keystore.
+2. Configure the Android project to sign release builds with it.
+3. Keep the keystore and passwords in a secure backup.
+4. Never commit the keystore, passwords, or signing secrets to GitHub.
+5. Use the same signing key for every future update of this app.
 
 ## Web Version
 
-JS Quest is also available as a web application.
+- **GitHub Pages:** [Open JS Quest Web](https://ihasan2008.github.io/JS-Quest-Web/)
+- **Vercel:** Not published yet.
 
-- **GitHub Pages:** https://ihasan2008.github.io/JS-Quest-Web/
-- **Vercel:** Add the deployed URL here when available.
+## Repository Structure
 
-## Screenshots & Assets
+```text
+JS-Quest-App/
+├── assets/
+│   ├── icon.svg
+│   ├── logo.png
+│   └── screenshots/
+├── Releases/
+│   └── JS-Quest-v2026.12.02/
+│       ├── JS-Quest-v2026.12.02.apk
+│       └── SHA256SUMS.txt
+├── README.md
+└── RELEASE_NOTES.md
+```
 
-Screenshots and app branding materials can be placed in the `assets/` folder.
+This repository is for **Android APK distribution, release files, screenshots, and documentation only**. Android development source code and the web application's source code are maintained separately.
 
-## Project Repositories
+## Related Repository
 
-| Repository | Purpose |
-|---|---|
-| [JS-Quest-App](https://github.com/ihasan2008/JS-Quest-App) | Android APK distribution and release information |
-| [JS-Quest-Web](https://github.com/ihasan2008/JS-Quest-Web) | Web application source code |
-
-**Note:** This repository is intended for Android app distribution. Keep the web application's source code and Android development/build files in their respective repositories.
+- [JS-Quest-Web](https://github.com/ihasan2008/JS-Quest-Web) — Web application source and hosting.
 
 ---
 
-**JS Quest — Learn JavaScript. Think logically. Solve problems.**
+<p align="center"><strong>JS Quest</strong><br>Learn JavaScript. Think logically. Solve problems.</p>
