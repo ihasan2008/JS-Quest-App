@@ -33,15 +33,12 @@ Only install APK files published through this repository's official Releases pag
 - Offline-friendly learning experience
 - Focused learning environment
 
-## Screenshots
+## App Preview
 
-| Learning | Dashboard |
-|---|---|
-| ![Learning screen](assets/screenshots/Screenshot_20261201-041245_28045617.jpg) | ![Dashboard screen](assets/screenshots/Screenshot_20261201-042115_b44ffdd4.jpg) |
-
-| App screen | App screen |
-|---|---|
-| ![App screen](assets/screenshots/Screenshot_20261201-042222_8b330b5c.jpg) | ![App screen](assets/screenshots/Screenshot_20261201-042306_00420bb7.jpg) |
+<p align="center">
+  <img src="assets/screenshots/Screenshot_20261201-041245_28045617.jpg" alt="JS Quest app preview" width="280">
+</p>
+<p align="center"><sub>JS Quest — Android app preview</sub></p>
 
 ## Release Information
 
@@ -99,6 +96,7 @@ JS-Quest-App/
 │   ├── icon.svg
 │   ├── logo.png
 │   └── screenshots/
+│       └── Screenshot_20261201-041245_28045617.jpg
 ├── Releases/
 │   └── JS-Quest-v2026.12.02/
 │       ├── JS-Quest-v2026.12.02.apk
